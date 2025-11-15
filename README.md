@@ -1,0 +1,1 @@
+# github-sidebar-collapser
