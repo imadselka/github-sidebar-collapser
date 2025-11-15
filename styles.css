@@ -1,0 +1,13 @@
+/* collapsed sidebar */
+.github-sidebar-collapsed {
+    width: 0 !important;
+    min-width: 0 !important;
+    max-width: 0 !important;
+    overflow: hidden !important;
+    opacity: 0 !important;
+    transition: all 0.25s ease;
+}
+/* move button to the far left when collapsed */
+#gh-sidebar-toggle.collapsed-position {
+    left: 10px !important;
+}
